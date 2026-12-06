@@ -1,57 +1,68 @@
-
 <p align="center">
-  <img src="assets/banner.svg" alt="Ibnmarzuk — Motion Graphics Designer, AI Video Creator, UGC Creator" width="100%"/>
+  <img src="assets/banner.svg" alt="Ibnmarzuk — AI-native developer, Web3 builder, motion designer, UGC creator" width="100%"/>
 </p>
 
 <p align="center">
-  <a href="https://ibn-marzuk.vercel.app/#motion"><img src="https://img.shields.io/badge/▶_Watch_my_motion_reel-a78bfa?style=for-the-badge" alt="Watch my motion reel"/></a>
   <a href="https://ibn-marzuk.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-22d3ee?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio"/></a>
-  <a href="mailto:ibnmarzuk207@gmail.com"><img src="https://img.shields.io/badge/Book_me-f472b6?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"/></a>
+  <a href="https://ibn-marzuk.vercel.app/#projects"><img src="https://img.shields.io/badge/Projects-a78bfa?style=for-the-badge" alt="Projects"/></a>
+  <a href="https://ibn-marzuk.vercel.app/#motion"><img src="https://img.shields.io/badge/▶_Motion_reel-f472b6?style=for-the-badge" alt="Motion reel"/></a>
+  <a href="mailto:ibnmarzuk207@gmail.com"><img src="https://img.shields.io/badge/Hire_me-0b0d17?style=for-the-badge&logo=gmail" alt="Email"/></a>
 </p>
 
 ## 👋 Hey, I'm Abdurrahman (Ibnmarzuk)
 
-I make **things move**. I'm a **motion graphics designer**, I use **AI to generate and direct video**, and I create **UGC** that feels like a real person talking, not an ad.
+I'm an **AI-native software developer and Web3 builder** from Ilorin, Nigeria. I ship full-stack products, build with LLMs and agentic workflows, and lead community.
 
-I started on the technical side (software and Web3) and that's still my edge: I can build the product, then make the video that sells it.
-
-## 🎬 What I do
-
-| | What you get | Good for |
-| --- | --- | --- |
-| **🎞️ Motion graphics** | Brand films, product reveals, announcement videos, animated logos, social motion | Startups, launches, events |
-| **🤖 AI video** | AI-generated video, scenes and visuals, directed and edited into something that looks intentional | Fast turnaround, big ideas, small budgets |
-| **📱 UGC content** | Authentic, creator-style videos for TikTok, Reels and Shorts, with hooks that hold attention | Brands, apps, products |
-
-## 🎥 Featured work
-
-| Project | What it is | Tools |
-| --- | --- | --- |
-| **BINAPAY — Brand Film** (0:20) | A 20-second brand introduction with a clean hand-off into the mark | After Effects · Premiere Pro |
-| **mySubWallet X — Product Reveal** (1:00) | A one-minute walkthrough of the wallet experience, cut to a steady rhythm | After Effects · Premiere Pro |
-| **Long Tail Solana Hack — Announcement** (0:32) | Event announcement built around the CoinGecko × Superteam lockup | After Effects · Premiere Pro |
-
-👉 **[Watch them all on my portfolio](https://ibn-marzuk.vercel.app/#motion)**
-
-## 🧰 Tools I work with
-
-<p>
-  <img src="https://skillicons.dev/icons?i=ae,pr,figma,ps,ai&theme=dark" alt="After Effects, Premiere Pro, Figma, Photoshop, Illustrator"/>
-</p>
-
-**Motion & edit:** After Effects · Premiere Pro · Figma · AI video generation tools
-**Build:** TypeScript · React · Node.js · Python · Web3 (Solana, Hedera)
-
-## 🚀 Beyond video
+What sets me apart: I also **make the video**. I'm a **motion graphics designer**, I use **AI to create motion video**, and I produce **UGC**. So I can build a product *and* the launch content around it.
 
 - 🧠 **AI Lead** at Onboard3
 - 🏢 **Founder**, Ibnmarzuk Creatives
 - 🌍 Web3 builder and community manager
-- 🛠️ Built **Support System**, a Web3 beginner platform with 14,500+ users
 
-## 📬 Let's work together
+## 🛠️ What I build
 
-Got a launch, a product or an idea that needs to move? Reach out:
+| | |
+| --- | --- |
+| **💻 Web & full-stack** | Portfolio and business sites, product frontends, APIs. React, TypeScript, Node.js |
+| **🤖 AI products** | RAG assistants, agentic workflows, workflow automation, LLM-powered tools |
+| **⛓️ Web3** | Wallet-connected experiences, token and presale interfaces, onboarding for beginners (Solana, Hedera) |
+| **🎨 UI/UX** | Interfaces designed and shipped by the same person |
+
+## 🚀 Selected projects
+
+| Project | What it is |
+| --- | --- |
+| **[Support System](https://ssweb3.lovable.app)** | Web3 beginner and community support platform, **14,500+ users** |
+| **[AgriGem](https://github.com/ibnmarzuk/agrigem)** | AI agronomist assistant for African farmers, powered by Gemma |
+| **WALE** | AI-powered student housing platform that connects renters with verified hosts |
+| **[FlatQuest](https://worldisflat.fun/build/me)** | Wallet-connected quest experience for the World Is Flat hackathon |
+| **[HopeAlive](https://hopealive-eight.vercel.app)** | Donor-focused digital product |
+| **RealFarm Token** | Token landing page and presale launchpad |
+
+More with write-ups on the **[portfolio](https://ibn-marzuk.vercel.app/#projects)**.
+
+## 🎬 Motion & content
+
+| Project | What it is | Tools |
+| --- | --- | --- |
+| **BINAPAY, Brand Film** (0:20) | Brand introduction with a clean hand-off into the mark | After Effects · Premiere Pro |
+| **mySubWallet X, Product Reveal** (1:00) | Walkthrough of the wallet experience in motion | After Effects · Premiere Pro |
+| **Long Tail Solana Hack** (0:32) | Announcement built around the CoinGecko × Superteam lockup | After Effects · Premiere Pro |
+
+👉 **[Watch them on my portfolio](https://ibn-marzuk.vercel.app/#motion)**
+
+## 🧰 Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,react,nodejs,py,go,docker,aws,gcp,pytorch,figma,ae,pr&theme=dark" alt="TypeScript, React, Node.js, Python, Go, Docker, AWS, GCP, PyTorch, Figma, After Effects, Premiere Pro"/>
+</p>
+
+**AI:** LLMs · RAG · agentic workflows · prompt engineering · Hugging Face · Gemma
+**Engineering:** TypeScript · React · Node.js · Python · Go · API design
+**Cloud:** Google Cloud · AWS · Docker · CI/CD
+**Creative:** After Effects · Premiere Pro · Figma · AI video generation
+
+## 📬 Let's build something
 
 <p>
   <a href="https://ibn-marzuk.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0b0d17?style=flat-square&logo=vercel" alt="Portfolio"/></a>
