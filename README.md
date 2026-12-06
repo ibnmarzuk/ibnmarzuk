@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Ibnmarzuk — AI-native developer, Web3 builder, motion designer, UGC creator" width="100%"/>
+  <img src="assets/banner.png" alt="Ibnmarzuk — AI-native developer, Web3 builder, motion designer, UGC creator" width="100%"/>
 </p>
 
 <p align="center">
@@ -28,8 +28,17 @@ What sets me apart: I also **make the video**. I'm a **motion graphics designer*
 | **⛓️ Web3** | Wallet-connected experiences, token and presale interfaces, onboarding for beginners (Solana, Hedera) |
 | **🎨 UI/UX** | Interfaces designed and shipped by the same person |
 
-## 🚀 Selected projects
+## 🚀 Featured projects
 
+### [OyeChain](https://oyechain.vercel.app): price in naira, get paid in any Solana token
+A merchant creates a payment link in naira. The customer pays with whatever they hold (SOL, BONK, JUP, WIF and more), and the merchant receives the exact amount in **USDC** on Solana, in seconds. One atomic transaction swaps through Jupiter and pays the merchant, so a short swap reverts instead of underpaying them. Naira pricing and token values come from the **CoinGecko API**.
+`TypeScript` · `Solana` · `Jupiter` · `CoinGecko API` · built for the CoinGecko API hackathon, Consumer Apps track · [Live app](https://oyechain.vercel.app)
+
+### [QueueLess](https://queueless-rouge-omega.vercel.app): less waiting, better service
+Virtual queue management for clinics, banks, telecom centres and government offices, starting in Ilorin. Customers join a queue remotely or by QR code and track their position live. Staff get one screen to call, serve or skip. Organisations get analytics and printable QR posters. Working **MVP** on a demo backend, with the Postgres schema and auth built and the live Supabase wiring still ahead.
+`TypeScript` · `Postgres` · `Supabase` · [Live demo](https://queueless-rouge-omega.vercel.app)
+
+### More
 | Project | What it is |
 | --- | --- |
 | **[Support System](https://ssweb3.lovable.app)** | Web3 beginner and community support platform, **14,500+ users** |
