@@ -34,21 +34,29 @@ What sets me apart: I also **make the video**. I'm a **motion graphics designer*
 A merchant creates a payment link in naira. The customer pays with whatever they hold (SOL, BONK, JUP, WIF and more), and the merchant receives the exact amount in **USDC** on Solana, in seconds. One atomic transaction swaps through Jupiter and pays the merchant, so a short swap reverts instead of underpaying them. Naira pricing and token values come from the **CoinGecko API**.
 `TypeScript` · `Solana` · `Jupiter` · `CoinGecko API` · built for the CoinGecko API hackathon, Consumer Apps track · [Live app](https://oyechain.vercel.app)
 
+<a href="https://oyechain.vercel.app"><img src="assets/oyechain/hero.jpg" alt="OyeChain landing page: Price it in naira. Get paid in crypto." width="100%"/></a>
+
+<table>
+  <tr>
+    <td align="center" width="25%"><img src="assets/oyechain/landing.jpg" alt="OyeChain mobile landing page"/><br/><sub><b>Landing</b></sub></td>
+    <td align="center" width="25%"><img src="assets/oyechain/create-link.jpg" alt="Create a payment link in naira"/><br/><sub><b>Create a link</b></sub></td>
+    <td align="center" width="25%"><img src="assets/oyechain/merchant-qr.jpg" alt="Merchant page with QR code"/><br/><sub><b>Merchant QR</b></sub></td>
+    <td align="center" width="25%"><img src="assets/oyechain/customer-pay.jpg" alt="Customer payment page"/><br/><sub><b>Customer pays</b></sub></td>
+  </tr>
+</table>
+
 ### [QueueLess](https://queueless-rouge-omega.vercel.app): less waiting, better service
 Virtual queue management for clinics, banks, telecom centres and government offices, starting in Ilorin. Customers join a queue remotely or by QR code and track their position live. Staff get one screen to call, serve or skip. Organisations get analytics and printable QR posters. Working **MVP** on a demo backend, with the Postgres schema and auth built and the live Supabase wiring still ahead.
 `TypeScript` · `Postgres` · `Supabase` · [Live demo](https://queueless-rouge-omega.vercel.app)
 
-### More
+### More live work
 | Project | What it is |
 | --- | --- |
-| **[Support System](https://ssweb3.lovable.app)** | Web3 beginner and community support platform, **14,500+ users** |
-| **[AgriGem](https://github.com/ibnmarzuk/agrigem)** | AI agronomist assistant for African farmers, powered by Gemma |
-| **WALE** | AI-powered student housing platform that connects renters with verified hosts |
+| **[AgriGem](https://agrigem.vercel.app)** | AI agronomist assistant for African farmers, powered by Gemma |
 | **[FlatQuest](https://worldisflat.fun/build/me)** | Wallet-connected quest experience for the World Is Flat hackathon |
 | **[HopeAlive](https://hopealive-eight.vercel.app)** | Donor-focused digital product |
-| **RealFarm Token** | Token landing page and presale launchpad |
 
-More with write-ups on the **[portfolio](https://ibn-marzuk.vercel.app/#projects)**.
+More on the **[portfolio](https://ibn-marzuk.vercel.app/#projects)**.
 
 ## 🎬 Motion & content
 
