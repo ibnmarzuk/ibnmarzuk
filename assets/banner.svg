@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-label="Ibnmarzuk — Motion Graphics Designer, AI Video Creator, UGC Creator">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0d17"/>
+      <stop offset="1" stop-color="#1a1033"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1000" height="260" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="260" fill="url(#bg)"/>
+
+    <!-- drifting shapes -->
+    <circle r="90" fill="#22d3ee" opacity="0.14">
+      <animate attributeName="cx" values="120;260;120" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="60;180;60" dur="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="120" fill="#f472b6" opacity="0.12">
+      <animate attributeName="cx" values="880;760;880" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="200;70;200" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="690" y="40" width="70" height="70" rx="12" fill="none" stroke="#a78bfa" stroke-width="2" opacity="0.5">
+      <animateTransform attributeName="transform" type="rotate" from="0 725 75" to="360 725 75" dur="14s" repeatCount="indefinite"/>
+    </rect>
+    <polygon points="0,-34 30,17 -30,17" fill="none" stroke="#22d3ee" stroke-width="2" opacity="0.5" transform="translate(860 170)">
+      <animateTransform attributeName="transform" type="rotate" additive="sum" from="0" to="-360" dur="18s" repeatCount="indefinite"/>
+    </polygon>
+
+    <!-- timeline playhead -->
+    <g opacity="0.55">
+      <line x1="0" y1="226" x2="1000" y2="226" stroke="#ffffff" stroke-opacity="0.15"/>
+      <rect x="60" y="214" width="180" height="10" rx="5" fill="#22d3ee" opacity="0.7"/>
+      <rect x="250" y="214" width="120" height="10" rx="5" fill="#a78bfa" opacity="0.7"/>
+      <rect x="380" y="214" width="240" height="10" rx="5" fill="#f472b6" opacity="0.7"/>
+      <rect x="630" y="214" width="90" height="10" rx="5" fill="#22d3ee" opacity="0.7"/>
+      <line y1="204" y2="240" stroke="#ffffff" stroke-width="2">
+        <animate attributeName="x1" values="60;720;60" dur="8s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="60;720;60" dur="8s" repeatCount="indefinite"/>
+      </line>
+    </g>
+
+    <!-- text -->
+    <text x="60" y="108" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="url(#accent)">
+      Ibnmarzuk
+      <animate attributeName="opacity" values="0;1" dur="1.2s" fill="freeze"/>
+    </text>
+    <text x="60" y="152" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#e5e7eb">
+      Motion Graphics Designer  ·  AI Video Creator  ·  UGC Creator
+      <animate attributeName="opacity" values="0;1" begin="0.6s" dur="1.2s" fill="freeze"/>
+    </text>
+    <text x="60" y="184" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#9ca3af">
+      Ilorin, Nigeria  ·  Turning ideas into scroll-stopping motion
+      <animate attributeName="opacity" values="0;1" begin="1.2s" dur="1.2s" fill="freeze"/>
+    </text>
+  </g>
+</svg>
