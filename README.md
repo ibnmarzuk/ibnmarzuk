@@ -53,6 +53,7 @@ Virtual queue management for clinics, banks, telecom centres and government offi
 | Project | What it is |
 | --- | --- |
 | **[AgriGem](https://agrigem.vercel.app)** | AI agronomist assistant for African farmers, powered by Gemma |
+| **[FlatQuest](https://flatquest-preview.vercel.app/)** | Wallet-connected quest experience for the World Is Flat hackathon |
 | **[HopeAlive](https://hopealive-eight.vercel.app)** | Donor-focused digital product |
 | **[RealFarm Token](https://realfarm-token.vercel.app/)** | Token landing page and presale launchpad |
 
