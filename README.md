@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://ibn-marzuk.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-22d3ee?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio"/></a>
-  <a href="https://ibn-marzuk.vercel.app/#projects"><img src="https://img.shields.io/badge/Projects-a78bfa?style=for-the-badge" alt="Projects"/></a>
-  <a href="https://ibn-marzuk.vercel.app/#motion"><img src="https://img.shields.io/badge/▶_Motion_reel-f472b6?style=for-the-badge" alt="Motion reel"/></a>
-  <a href="mailto:ibnmarzuk207@gmail.com"><img src="https://img.shields.io/badge/Hire_me-0b0d17?style=for-the-badge&logo=gmail" alt="Email"/></a>
+  <a href="https://ibn-marzuk.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-b7f26b?style=for-the-badge&logo=vercel&logoColor=0f1f17" alt="Portfolio"/></a>
+  <a href="https://ibn-marzuk.vercel.app/#projects"><img src="https://img.shields.io/badge/Projects-1f4d36?style=for-the-badge" alt="Projects"/></a>
+  <a href="https://ibn-marzuk.vercel.app/#motion"><img src="https://img.shields.io/badge/▶_Motion_reel-0f1f17?style=for-the-badge" alt="Motion reel"/></a>
+  <a href="mailto:ibnmarzuk207@gmail.com"><img src="https://img.shields.io/badge/Hire_me-1f4d36?style=for-the-badge&logo=gmail" alt="Email"/></a>
 </p>
 
 ## 👋 Hey, I'm Abdurrahman (Ibnmarzuk)
@@ -65,14 +65,14 @@ More with write-ups on the **[portfolio](https://ibn-marzuk.vercel.app/#projects
 ## 📬 Let's build something
 
 <p>
-  <a href="https://ibn-marzuk.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0b0d17?style=flat-square&logo=vercel" alt="Portfolio"/></a>
-  <a href="https://x.com/Ibn_marzuk"><img src="https://img.shields.io/badge/X-0b0d17?style=flat-square&logo=x" alt="X"/></a>
-  <a href="https://www.linkedin.com/in/ibnmarzuk1"><img src="https://img.shields.io/badge/LinkedIn-0b0d17?style=flat-square&logo=linkedin" alt="LinkedIn"/></a>
-  <a href="https://t.me/ibnmarzuk"><img src="https://img.shields.io/badge/Telegram-0b0d17?style=flat-square&logo=telegram" alt="Telegram"/></a>
-  <a href="mailto:ibnmarzuk207@gmail.com"><img src="https://img.shields.io/badge/Email-0b0d17?style=flat-square&logo=gmail" alt="Email"/></a>
+  <a href="https://ibn-marzuk.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0f1f17?style=flat-square&logo=vercel" alt="Portfolio"/></a>
+  <a href="https://x.com/Ibn_marzuk"><img src="https://img.shields.io/badge/X-0f1f17?style=flat-square&logo=x" alt="X"/></a>
+  <a href="https://www.linkedin.com/in/ibnmarzuk1"><img src="https://img.shields.io/badge/LinkedIn-0f1f17?style=flat-square&logo=linkedin" alt="LinkedIn"/></a>
+  <a href="https://t.me/ibnmarzuk"><img src="https://img.shields.io/badge/Telegram-0f1f17?style=flat-square&logo=telegram" alt="Telegram"/></a>
+  <a href="mailto:ibnmarzuk207@gmail.com"><img src="https://img.shields.io/badge/Email-0f1f17?style=flat-square&logo=gmail" alt="Email"/></a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ibnmarzuk&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="150"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ibnmarzuk&theme=tokyonight&hide_border=true" alt="GitHub streak" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=ibnmarzuk&show_icons=true&bg_color=f0f0ea&title_color=1f4d36&text_color=0f1f17&icon_color=1f4d36&border_color=dcdcd4" alt="GitHub stats" height="150"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ibnmarzuk&background=F0F0EA&ring=1F4D36&fire=1F4D36&currStreakNum=0F1F17&sideNums=0F1F17&currStreakLabel=1F4D36&sideLabels=5D655F&dates=5D655F&border=DCDCD4" alt="GitHub streak" height="150"/>
 </p>
